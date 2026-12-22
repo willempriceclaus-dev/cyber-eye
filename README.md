@@ -11,6 +11,9 @@ Open `index.html` from any web server.
 | Scroll or pinch | Zooms into whatever is under the pointer, up to 15x |
 | Right-drag | Moves the camera around the eye |
 | Space, F, M | Blink, full screen, mute |
+| P | Shows frame rate, graphics card and drawing size |
+
+Resolution follows your graphics card: the page starts below full size and climbs while there is room. If the browser is not using the graphics card at all, the still stays up with a note saying so.
 
 Sound starts on the first click. With reduced motion turned on, the sign stops flickering, the falling rain is hidden and the display changes slowly.
 
