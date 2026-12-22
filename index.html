@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kerbside optic</title>
+<meta name="description" content="An illegal eye implant in extreme close-up on a rainy neon street, drawn live in your browser. The micro-display iris follows the pointer, click cycles its modes, and scroll zooms in until the light cells separate.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#0b0a10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="touch-icon.png">
+<link rel="canonical" href="https://willempriceclaus-dev.github.io/cyber-eye/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kerbside optic">
+<meta property="og:description" content="An illegal eye implant in extreme close-up on a rainy neon street, drawn live in your browser. The micro-display iris follows the pointer, click cycles its modes, and scroll zooms in until the light cells separate.">
+<meta property="og:url" content="https://willempriceclaus-dev.github.io/cyber-eye/">
+<meta property="og:image" content="https://willempriceclaus-dev.github.io/cyber-eye/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Close-up of a cybernetic eye with a neon street reflected in it">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="still.jpg" media="(min-aspect-ratio: 81/50)">
+<style>
+html,body{margin:0;height:100%;background:#0b0a10;overflow:hidden;overscroll-behavior:none}
+.still,canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+.still{object-fit:cover;object-position:50% 50%}
+@media (min-aspect-ratio:81/50){.still{object-fit:fill;width:auto;max-width:none;height:100%;left:50%;right:auto;transform:translateX(-50%)}}
+canvas{touch-action:none;outline:0;opacity:0;transition:opacity .7s ease}
+.live canvas{opacity:1;cursor:none}
+@media (prefers-reduced-motion:reduce){canvas{transition:none}}
+</style>
+</head>
+<body>
+<picture><source media="(max-aspect-ratio: 81/50)" srcset="still-tall.jpg"><img class="still" src="still.jpg" alt="Close-up of a cybernetic eye with a cyan display iris, chrome plates along the brow and rain on the skin"></picture>
+<canvas aria-hidden="true"></canvas>
+<script src="three.min.js"></script>
+<script src="eye.js"></script>
+</body>
+</html>
